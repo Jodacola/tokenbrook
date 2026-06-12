@@ -1,0 +1,11 @@
+.venv/
+output/
+variations/
+.DS_Store
+__pycache__/
+
+# server build artifacts + runtime state
+server/bin/
+*.db
+*.db-wal
+*.db-shm

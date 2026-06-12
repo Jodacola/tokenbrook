@@ -1,0 +1,30 @@
+[Unit]
+Description=tokenbrook (Tokenbrook Vale) live activity server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=tokenbrook
+Group=tokenbrook
+WorkingDirectory=/opt/tokenbrook
+ExecStart=/opt/tokenbrook/tokenbrook-server
+Restart=always
+RestartSec=2
+
+# Configuration (override by editing here or via a drop-in).
+Environment=PORT=8080
+Environment=STATIC=/opt/tokenbrook/web
+Environment=DB_PATH=/var/lib/tokenbrook/tokenbrook.db
+Environment=TTL_SECONDS=900
+
+# Hardening: the server only needs its data dir and the static assets.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/tokenbrook
+StateDirectory=tokenbrook
+
+[Install]
+WantedBy=multi-user.target

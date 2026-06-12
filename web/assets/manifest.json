@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "frame": {
+    "w": 32,
+    "h": 50
+  },
+  "characters": {
+    "atlas": "characters.json",
+    "image": "characters.png",
+    "count": 10,
+    "modulo": 10,
+    "directions": [
+      "up",
+      "left",
+      "down",
+      "right"
+    ],
+    "poses": {
+      "walking": {
+        "animated": true,
+        "frameCount": 8,
+        "fps": 8
+      },
+      "sitting": {
+        "animated": false,
+        "frameCount": 1
+      }
+    },
+    "namePattern": "c{index}_{pose}_{direction}"
+  },
+  "office": {
+    "atlas": "office.json",
+    "image": "office.png",
+    "carpets": {
+      "prefix": "carpet_",
+      "count": 63
+    },
+    "desk": {
+      "frame": "desk",
+      "w": 58,
+      "h": 35
+    },
+    "laptop": {
+      "off": "laptop_down-off",
+      "on": "laptop_down-on",
+      "w": 32,
+      "h": 32
+    },
+    "chair": {
+      "up": "chair_up",
+      "rightChair": "chair_right-chair",
+      "rightHandle": "chair_right-handle",
+      "down": "chair_down",
+      "w": 32,
+      "h": 34
+    },
+    "walls": {
+      "prefix": "iwall_",
+      "count": 16,
+      "w": 16,
+      "h": 48
+    },
+    "extWalls": {
+      "prefix": "ewall_",
+      "colors": [
+        "tan",
+        "gray",
+        "darkGrey",
+        "red",
+        "black",
+        "brown"
+      ],
+      "w": 16,
+      "h": 48
+    },
+    "counter": {
+      "left": "counter_counter-left",
+      "tile": "counter_counter-tile",
+      "right": "counter_counter-right",
+      "drawers": "counter_drawers",
+      "cabinetLeft": "counter_cabinet-left",
+      "cabinetRight": "counter_cabinet-right",
+      "w": 16,
+      "h": 20
+    },
+    "clutter": {
+      "frames": [
+        "clutter_coffeeMaker",
+        "clutter_cup1",
+        "clutter_cups",
+        "clutter_cup2",
+        "clutter_box1",
+        "clutter_box2",
+        "clutter_flower1",
+        "clutter_flower2",
+        "clutter_paper1",
+        "clutter_paper2",
+        "clutter_pic1",
+        "clutter_pic2",
+        "clutter_basket1",
+        "clutter_basket2",
+        "clutter_phone1",
+        "clutter_phone2"
+      ]
+    },
+    "borders": {
+      "prefix": "border_",
+      "w": 6,
+      "h": 6
+    },
+    "steps": {
+      "frame": "steps",
+      "w": 32,
+      "h": 16
+    },
+    "stairs": {
+      "frame": "stairs",
+      "w": 64,
+      "h": 64
+    },
+    "terrain": {
+      "prefix": "terrain_",
+      "tile": 32,
+      "smallBushes": [
+        "small-bush-1",
+        "small-bush-2",
+        "small-bush-3",
+        "small-bush-4",
+        "small-bush-5",
+        "small-bush-6",
+        "small-bush-7",
+        "small-bush-8"
+      ],
+      "bigBushes": [
+        "big-bush-1",
+        "big-bush-2",
+        "big-bush-3",
+        "big-bush-4",
+        "big-bush-5"
+      ],
+      "grass": [
+        "grass-texture-1",
+        "grass-texture-2",
+        "grass-texture-3",
+        "grass-texture-4",
+        "grass-texture-5",
+        "grass-texture-6",
+        "grass-texture-7",
+        "grass-texture-8"
+      ],
+      "dirt": [
+        "dirt-texture-1",
+        "dirt-texture-2",
+        "dirt-texture-3"
+      ],
+      "edgePrefix": "dirt-to-grass-",
+      "dirtCapPrefix": "grass-to-dirt-",
+      "waterEdgePrefix": "grass-to-water-",
+      "waterCenter": "water-center",
+      "waterElbowPrefix": "water-to-grass-",
+      "waterfall": [
+        "waterfall-1",
+        "waterfall-2",
+        "waterfall-3",
+        "waterfall-4"
+      ],
+      "trees": [
+        "tree-1",
+        "tree-2"
+      ]
+    }
+  }
+}

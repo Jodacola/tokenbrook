@@ -1,0 +1,297 @@
+{
+    "frame": {
+        "x": 32,
+        "y": 50
+    },
+    "order": [
+        "body",
+        "shoes",
+        "pants",
+        "shirt",
+        "head",
+        "hair"
+    ],
+    "palette": {
+        "bodyAndHead": [
+            "#ffceb4",
+            "#e1ac96",
+            "#b48a78",
+            "#87675a",
+            "#3c2e28"
+        ],
+        "shoes": [
+            "#99033c",
+            "#87c698",
+            "#580663",
+            "#111111",
+            "#1e5429",
+            "#004f3b",
+            "#b79a9d",
+            "#1c151b",
+            "#21151d",
+            "#281300"
+        ],
+        "pants": [
+            "#858a8c",
+            "#333131",
+            "#0c0b0c",
+            "#2f486d",
+            "#997346",
+            "#010823"
+        ],
+        "shirt": [
+            "#e2ffb2",
+            "#a28af2",
+            "#7898e8",
+            "#a3f7ff",
+            "#f46e92",
+            "#f981b5",
+            "#91fffd",
+            "#fce8b3",
+            "#8cf7de"
+        ],
+        "hair": [
+            "#2D2623",
+            "#7F6343",
+            "#DDD39E",
+            "#D2B065",
+            "#C6812A",
+            "#A75C19",
+            "#FF5D06",
+            "#FFC928",
+            "#3ECB32",
+            "#009F87",
+            "#6637DF",
+            "#FB3073",
+            "#23120b",
+            "#3d2314",
+            "#5a3825",
+            "#cc9966",
+            "#2c1608",
+            "#8A4A2C",
+            "#AC483B"
+        ]
+    },
+    "walking": {
+        "sources": {
+            "body": "walking-body.png",
+            "shoes": "walking-shoes.png",
+            "pants": "walking-pants.png",
+            "shirt": "walking-shirt.png",
+            "head": "walking-head.png",
+            "hair": [
+                "walking-hair-1.png",
+                "walking-hair-2.png",
+                "walking-hair-3.png",
+                "walking-hair-4.png",
+                "walking-hair-5.png"
+            ]
+        },
+        "positioning": [
+            [
+                {
+                    "direction": "up",
+                    "positions": [
+                        [
+                            16,
+                            0
+                        ],
+                        [
+                            80,
+                            0
+                        ],
+                        [
+                            144,
+                            0
+                        ],
+                        [
+                            208,
+                            0
+                        ],
+                        [
+                            272,
+                            0
+                        ],
+                        [
+                            336,
+                            0
+                        ],
+                        [
+                            400,
+                            0
+                        ],
+                        [
+                            464,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "direction": "left",
+                    "positions": [
+                        [
+                            16,
+                            62
+                        ],
+                        [
+                            80,
+                            62
+                        ],
+                        [
+                            144,
+                            62
+                        ],
+                        [
+                            208,
+                            62
+                        ],
+                        [
+                            272,
+                            62
+                        ],
+                        [
+                            336,
+                            62
+                        ],
+                        [
+                            400,
+                            62
+                        ],
+                        [
+                            464,
+                            62
+                        ]
+                    ]
+                },
+                {
+                    "direction": "down",
+                    "positions": [
+                        [
+                            16,
+                            126
+                        ],
+                        [
+                            80,
+                            126
+                        ],
+                        [
+                            144,
+                            126
+                        ],
+                        [
+                            208,
+                            126
+                        ],
+                        [
+                            272,
+                            126
+                        ],
+                        [
+                            336,
+                            126
+                        ],
+                        [
+                            400,
+                            126
+                        ],
+                        [
+                            464,
+                            126
+                        ]
+                    ]
+                },
+                {
+                    "direction": "right",
+                    "positions": [
+                        [
+                            16,
+                            190
+                        ],
+                        [
+                            80,
+                            190
+                        ],
+                        [
+                            144,
+                            190
+                        ],
+                        [
+                            208,
+                            190
+                        ],
+                        [
+                            272,
+                            190
+                        ],
+                        [
+                            336,
+                            190
+                        ],
+                        [
+                            400,
+                            190
+                        ],
+                        [
+                            464,
+                            190
+                        ]
+                    ]
+                }
+            ]
+        ]
+    },
+    "sitting": {
+        "sources": {
+            "body": "sitting-body.png",
+            "shoes": "sitting-shoes.png",
+            "pants": "sitting-pants.png",
+            "shirt": "sitting-shirt.png",
+            "head": "sitting-head.png",
+            "hair": [
+                "sitting-hair-1.png",
+                "sitting-hair-2.png",
+                "sitting-hair-3.png",
+                "sitting-hair-4.png",
+                "sitting-hair-5.png"
+            ]
+        },
+        "positioning": [
+            {
+                "direction": "up",
+                "positions": [
+                    [
+                        17,
+                        0
+                    ]
+                ]
+            },
+            {
+                "direction": "left",
+                "positions": [
+                    [
+                        12,
+                        62
+                    ]
+                ]
+            },
+            {
+                "direction": "down",
+                "positions": [
+                    [
+                        17,
+                        126
+                    ]
+                ]
+            },
+            {
+                "direction": "right",
+                "positions": [
+                    [
+                        22,
+                        189
+                    ]
+                ]
+            }
+        ]
+    }
+}

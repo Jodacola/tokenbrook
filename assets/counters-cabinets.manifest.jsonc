@@ -1,0 +1,11 @@
+{
+    "name": "counters-cabinets",
+    "layers": [
+        { "object": "counter-left", "size": [ 16, 20 ], "position": [0,0] },
+        { "object": "counter-tile", "size": [ 16, 20 ], "position": [16,0] }, // tiled between counter-left and counter-right
+        { "object": "counter-right", "size": [ 16, 20 ], "position": [32,0] },
+        { "object": "drawers", "size": [ 16, 20 ], "position": [0,20] },
+        { "object": "cabinet-left", "size": [ 16, 20 ], "position": [16,20] },
+        { "object": "cabinet-right", "size": [ 16, 20 ], "position": [32,20] }
+    ]
+}

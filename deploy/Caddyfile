@@ -1,0 +1,16 @@
+# Caddy reverse proxy for tokenbrook — automatic HTTPS via Let's Encrypt.
+# Replace vale.example.com with your domain, then: caddy run --config Caddyfile
+#
+# Caddy terminates TLS and proxies to the local server on :8080.
+
+vale.example.com {
+	encode zstd gzip
+
+	# SSE must not be buffered or it will appear to "hang" with no events.
+	@sse path /events
+	reverse_proxy @sse localhost:8080 {
+		flush_interval -1
+	}
+
+	reverse_proxy localhost:8080
+}

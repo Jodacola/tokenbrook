@@ -1,0 +1,131 @@
+{
+    "name": "external-walls", // each wall has 3 positions: left-most, tile-able middle, and right-most; always tile the middle for extending the wall
+    "layers": [
+        {
+            "color": "tan",
+            "size": [
+                32,
+                96
+            ],
+            "positions": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    32,
+                    0
+                ],
+                [
+                    64,
+                    0
+                ]
+            ]
+        },
+        {
+            "color": "gray",
+            "size": [
+                32,
+                96
+            ],
+            "positions": [
+                [
+                    96,
+                    0
+                ],
+                [
+                    128,
+                    0
+                ],
+                [
+                    160,
+                    0
+                ]
+            ]
+        },
+        {
+            "color": "darkGrey",
+            "size": [
+                32,
+                96
+            ],
+            "positions": [
+                [
+                    0,
+                    96
+                ],
+                [
+                    32,
+                    96
+                ],
+                [
+                    64,
+                    96
+                ]
+            ]
+        },
+        {
+            "color": "red",
+            "size": [
+                32,
+                96
+            ],
+            "positions": [
+                [
+                    96,
+                    96
+                ],
+                [
+                    128,
+                    96
+                ],
+                [
+                    160,
+                    96
+                ]
+            ]
+        },
+        {
+            "color": "black",
+            "size": [
+                32,
+                96
+            ],
+            "positions": [
+                [
+                    0,
+                    192
+                ],
+                [
+                    32,
+                    192
+                ],
+                [
+                    64,
+                    192
+                ]
+            ]
+        },
+        {
+            "color": "brown",
+            "size": [
+                32,
+                96
+            ],
+            "positions": [
+                [
+                    96,
+                    192
+                ],
+                [
+                    128,
+                    192
+                ],
+                [
+                    160,
+                    192
+                ]
+            ]
+        }
+    ]
+}

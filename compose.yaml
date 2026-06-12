@@ -1,0 +1,11 @@
+services:
+  tokenbrook:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - tokenbrook-data:/data
+    restart: unless-stopped
+
+volumes:
+  tokenbrook-data:

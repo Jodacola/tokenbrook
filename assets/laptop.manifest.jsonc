@@ -1,0 +1,27 @@
+{
+    "name": "laptop",
+    "layers": [
+        {
+            "direction": "down-off", // the laptop is off, not used
+            "size": [
+                32,
+                32
+            ],
+            "position": [
+                0,
+                0
+            ]
+        },
+        {
+            "direction": "down-on", // the laptop is on and being used
+            "size": [
+                32,
+                32
+            ],
+            "position": [
+                32,
+                0
+            ]
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "name": "office-chair",
+    "layers": [
+        {
+            "direction": "up",
+            "size": [
+                32,
+                34
+            ],
+            "position": [
+                0,
+                0
+            ]
+        },
+        { // the main chair to be layered under a character sitting in the chair when facing right
+            "direction": "right-chair",
+            "size": [
+                32,
+                34
+            ],
+            "position": [
+                32,
+                0
+            ]
+        },
+        { // the handle to be layered over a character sitting in the chair when facing right
+            "direction": "right-handle",
+            "size": [
+                32,
+                34
+            ],
+            "position": [
+                64,
+                0
+            ]
+        },
+        { // front-facing chair (seat visible) for an empty seat or a character facing down
+            "direction": "down",
+            "size": [
+                32,
+                34
+            ],
+            "position": [
+                0,
+                46
+            ]
+        }
+    ]
+}

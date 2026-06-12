@@ -1,0 +1,10 @@
+.git
+.venv
+output/
+__pycache__/
+*.db*
+server/bin/
+assets/
+deploy/
+*.md
+.python-version

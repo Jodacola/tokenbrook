@@ -18,7 +18,7 @@ Head on over to https://demo.tokenbrook.com, where I currently have my own agent
 
 You can even configure your own hook to point at the demo site by using the following ingest URL: https://demo.tokenbrook.com/ingest
 
-See [Quickstart - Join as a participant](a-join-as-a-participant) to connect.
+See [Quickstart - Join as a participant](#a-join-as-a-participant) to connect.
 
 Also, don't come at me too hard if my little home server falls over. 😅
 
